@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vértice Detail Studio | Estética automotiva em Itapevi</title>
+  <meta name="description" content="Explore a Vértice Detail Studio, uma demonstração de estética automotiva em Itapevi com lavagem técnica, polimento, vitrificação e higienização interna.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#090b0f">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Vértice Detail Studio | Estética automotiva em Itapevi">
+  <meta property="og:description" content="Conheça os serviços, veja a galeria e simule um pedido de orçamento neste site de demonstração.">
+  <meta property="og:image" content="https://vertice-detail-studio.cottoncress32.chatgpt.site/assets/compartilhamento.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilo.css">
+  <script src="dados.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#principal">Ir para o conteúdo</a>
+  <header class="topo" id="inicio">
+    <div class="wrap nav-layout">
+      <a class="marca" href="#inicio" aria-label="Início da Vértice Detail Studio">
+        <span class="simbolo" aria-hidden="true"><svg viewBox="0 0 42 37"><path d="M1 3h9l13 27-9 4zM18 3h9l-6 12-5-9zM31 3h10L28 31l-5-9z" fill="currentColor"/></svg></span>
+        <span><b data-text="marca">VÉRTICE</b><small data-text="complemento">DETAIL STUDIO</small></span>
+      </a>
+      <button type="button" class="menu" aria-expanded="false" aria-controls="navegacao">
+        <span data-icon="menu"></span> Menu
+      </button>
+      <nav id="navegacao" aria-label="Navegação principal">
+        <a href="#inicio" aria-current="location">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="btn btn-topo" href="#contato"><span data-icon="message"></span> Solicitar orçamento</a>
+    </div>
+  </header>
+
+  <main id="principal">
+    <section class="hero" aria-labelledby="titulo-principal">
+      <picture class="hero-foto">
+        <source media="(max-width: 640px)" srcset="assets/capa-mobile.webp">
+        <img src="assets/capa.webp" width="1536" height="1024" fetchpriority="high" alt="Cupê grafite sob iluminação azul em um estúdio de detalhamento automotivo">
+      </picture>
+      <div class="wrap hero-wrap">
+        <div class="hero-copy">
+          <p class="eyebrow linha" data-text="regiao">ESTÚDIO DE DETAILING EM ITAPEVI, SP</p>
+          <h1 id="titulo-principal">Estética<br>automotiva<br><em>de precisão.</em></h1>
+          <p class="hero-descricao" data-text="introducao">Da pintura ao interior, um cuidado técnico que devolve brilho, protege o acabamento e valoriza seu carro.</p>
+          <div class="acoes">
+            <a class="btn" href="#contato"><span data-icon="message"></span> Solicitar orçamento</a>
+            <a class="btn btn-sec" href="#servicos">Ver serviços</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="faixa">
+      <div class="wrap faixa-grid">
+        <div><span data-icon="pin"></span><span><b data-text="cidade">Itapevi, SP</b><small>Estúdio de estética automotiva</small></span></div>
+        <div><span data-icon="calendar"></span><span><b>Com hora marcada</b><small>Tempo reservado para seu veículo</small></span></div>
+        <div><span data-icon="shield"></span><span><b>Avaliação da pintura</b><small>Orientação sobre o serviço adequado</small></span></div>
+      </div>
+    </div>
+
+    <section id="servicos" class="wrap secao">
+      <div class="cabecalho">
+        <div><p class="eyebrow linha">Serviços</p><h2>Do brilho <em>à proteção.</em></h2></div>
+        <p>Escolha o cuidado que seu carro precisa. Consulte o que cada serviço inclui antes de pedir seu orçamento.</p>
+      </div>
+      <div class="servicos-grid" id="lista-servicos"></div>
+      <noscript><p>Lavagem técnica, polimento, vitrificação e higienização interna.</p></noscript>
+    </section>
+
+    <section class="historia" aria-labelledby="titulo-estudio">
+      <div class="wrap historia-layout">
+        <div class="historia-foto">
+          <img src="assets/estudio.webp" width="512" height="512" loading="lazy" alt="Traseira de um cupê grafite com lanternas vermelhas no estúdio">
+        </div>
+        <div class="historia-copy">
+          <p class="eyebrow linha">O estúdio</p>
+          <h2 id="titulo-estudio">Cada carro pede <em>um cuidado.</em></h2>
+          <p data-text="sobre">Começamos pela condição da pintura e do interior. A partir daí, orientamos quais cuidados fazem sentido para o seu veículo e para a sua rotina.</p>
+          <a class="btn btn-sec" href="#contato">Conversar sobre meu carro</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="wrap secao">
+      <div class="cabecalho">
+        <div><p class="eyebrow linha">Galeria</p><h2>De perto, <em>nos detalhes.</em></h2></div>
+        <p>Imagens ilustrativas de pintura, rodas e interior. Selecione uma foto para ampliar.</p>
+      </div>
+      <div class="galeria-grid" id="lista-fotos"></div>
+    </section>
+
+    <section id="avaliacoes" class="avaliacoes">
+      <div class="wrap secao">
+        <div class="cabecalho">
+          <div><p class="eyebrow linha">Avaliações</p><h2>O que dizem <em>os clientes.</em></h2></div>
+          <p id="nota-avaliacoes">Depoimentos ilustrativos para a apresentação do site.</p>
+        </div>
+        <div class="avaliacoes-grid" id="lista-avaliacoes"></div>
+      </div>
+    </section>
+
+    <section id="duvidas" class="wrap secao faq">
+      <div><p class="eyebrow linha">Perguntas frequentes</p><h2>Antes de <em>agendar.</em></h2></div>
+      <div id="lista-perguntas"></div>
+    </section>
+
+    <section id="contato" class="contato">
+      <div class="wrap secao">
+        <div class="cabecalho">
+          <div><p class="eyebrow linha">Contato e orçamento</p><h2>Vamos cuidar <em>do seu carro?</em></h2></div>
+          <p>Conte qual é o carro e qual serviço você procura para começar seu orçamento.</p>
+        </div>
+        <div class="contato-grid">
+          <div class="contato-info">
+            <h3>Onde estamos</h3>
+            <div class="info-grid" id="lista-contato"></div>
+            <p class="nota" id="nota-contato">Endereço, contatos e horários ilustrativos.</p>
+          </div>
+          <form class="form" id="form-orcamento">
+            <div class="campos">
+              <label>Seu nome<input name="nome" placeholder="Como podemos chamar você?" autocomplete="name" maxlength="80" required></label>
+              <label>Modelo do carro<input name="veiculo" placeholder="Ex. Honda Civic 2020" maxlength="90" required></label>
+            </div>
+            <label>Serviço de interesse<select name="servico" id="servico-interesse" required><option value="">Selecione um serviço</option></select></label>
+            <label><span>O que você quer melhorar? <span class="opcional">(opcional)</span></span><textarea name="mensagem" placeholder="Ex. Quero remover marcas leves da pintura." maxlength="500" rows="3"></textarea></label>
+            <button type="submit" class="btn"><span data-icon="message"></span> <span id="acao-form">Simular pedido de orçamento</span></button>
+            <p class="nota" id="nota-form">Na demonstração, o formulário apenas monta a mensagem na tela.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap rodape">
+      <a class="marca" href="#inicio" aria-label="Voltar ao início">
+        <span class="simbolo" aria-hidden="true"><svg viewBox="0 0 42 37"><path d="M1 3h9l13 27-9 4zM18 3h9l-6 12-5-9zM31 3h10L28 31l-5-9z" fill="currentColor"/></svg></span>
+        <span><b data-text="marca">VÉRTICE</b><small data-text="complemento">DETAIL STUDIO</small></span>
+      </a>
+      <nav aria-label="Navegação do rodapé"><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
+      <p class="nota" id="nota-rodape">Site demonstrativo. Empresa e informações fictícias.</p>
+    </div>
+  </footer>
+
+  <dialog id="detalhe" aria-labelledby="titulo-modal">
+    <button class="fechar" type="button" data-close aria-label="Fechar"><span data-icon="close"></span></button>
+    <div id="conteudo-modal"></div>
+  </dialog>
+
+  <template id="modelo-servico">
+    <article class="cartao">
+      <img alt="" width="512" height="512" loading="lazy">
+      <div class="cartao-copy">
+        <p class="categoria"></p><h3></h3><p class="resumo"></p>
+        <button class="text-btn" type="button">Ver detalhes <span aria-hidden="true">+</span></button>
+      </div>
+    </article>
+  </template>
+  <template id="modelo-foto">
+    <button type="button" class="foto">
+      <img width="512" height="512" loading="lazy" alt="">
+      <span class="foto-label"><b></b><span data-icon="expand"></span></span>
+    </button>
+  </template>
+</body>
+</html>
